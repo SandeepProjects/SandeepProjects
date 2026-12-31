@@ -4,7 +4,7 @@
 
 Web Designer & Front-End Developer · React.js, WordPress & October CMS Websites | Motion Designer – Instagram Reels & Motion Video
 
-Web designer, front-end developer and motion designer in New Delhi, India, with agency experience in Cyprus. I design in Figma and build responsive React.js, TypeScript, WordPress and October CMS websites, with website QA, hosting and domain care. First Class Honours, UCLan Cyprus 2026. Live client work in the UK and Cyprus.
+Web Designer & Front-End Developer + Motion Designer in New Delhi, India, with agency experience in Cyprus. 4 years of web designing, 4 years of HTML/front-end development and 2 years of video production. Freelance since November 2024. I design in Figma and build responsive React.js, TypeScript, WordPress and October CMS websites, with website QA, hosting and domain care. BSc (Hons) First Class, UCLan Cyprus 2026. Live client work includes Orama, Amworth and BusinessLending.uk in the UK and Cyprus.
 
 I produce scroll-stopping 9:16 short-form videos end to end — research, hook, script and storyboard, AI scene prompts, continuous-motion animation in Remotion and GSAP (no slideshows), voiceover, word-synced captions, cover design, and copy-ready launch packs for Instagram Reels and YouTube Shorts. Every video is frame-checked for continuity, sound and safe zones before delivery. Including 13 types of videos for Instagram.
 
@@ -19,7 +19,7 @@ New Delhi, India · Working with clients in Cyprus, the UK and internationally
 
 ## Skills
 
-Web Design · Front-End Development · React.js · TypeScript · Figma · WordPress · October CMS · Twig · Tailwind CSS · Responsive Design · Website QA · Landing Pages · Website Redesign
+Web Design · Front-End Development · HTML5 · CSS3 · JavaScript · React.js · TypeScript · Figma · UI/UX Design · WordPress · October CMS · Twig · Tailwind CSS · Responsive Design · Website QA · Landing Pages · Website Redesign · GSAP
 
 AI Short-Form Video Production · Remotion Motion Graphics · Kinetic Typography · Scroll-Story Websites (GSAP ScrollTrigger) · AI Video Prompt Engineering · Word-Synced Captions · Voiceover Production · Reel Hooks & Retention · Thumbnail & Cover Design · Instagram Reels & YouTube Shorts Packaging
 
